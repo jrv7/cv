@@ -7,3 +7,5 @@
 .contact .contact-note p{color:#e1edf2}
 
 .contact > .contact-note > p:not(.eyebrow){color:#e1edf2}
+/* Distinct contact channels, with text labels retained for accessibility. */
+.contact-action{gap:10px;min-height:50px;text-decoration:none;transition:background-color .15s,border-color .15s}.contact-action svg{width:19px;height:19px;flex:none}.contact-mail{background:#fff;border:1px solid #fff;color:#163b59}.contact-mail:hover{background:#e8f4f8}.contact-phone{background:#284f69;border:1px solid #90b8c7;color:#fff}.contact-phone:hover{background:#356883}.contact-whatsapp{background:#167c46;border:1px solid #167c46;color:#fff}.contact-whatsapp:hover{background:#106739}.contact-linkedin{background:#0a66c2;border:1px solid #0a66c2;color:#fff}.contact-linkedin:hover{background:#075397}.contact-action:focus-visible{outline:3px solid #f6d974;outline-offset:3px}
